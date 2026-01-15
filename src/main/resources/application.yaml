@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: HospitalManagementSystem
+  datasource: 
+    url: jdbc:${DB_URL:mysql://localhost:3306/hospital_db?createDatabaseIfNotExist=true}
+    username: ${DB_USER:root}
+    password: ${DB_PASSWORD}
+server:
+  port: ${PORT:8280}
