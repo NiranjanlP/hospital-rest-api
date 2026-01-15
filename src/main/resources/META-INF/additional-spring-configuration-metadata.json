@@ -1,0 +1,17 @@
+{"properties": [
+  {
+    "name": "admin.email",
+    "type": "java.lang.String",
+    "description": "An email address for Administrator"
+  },
+  {
+    "name": "admin.password",
+    "type": "java.lang.String",
+    "description": "Password for Administrator"
+  },
+  {
+    "name": "admin.username",
+    "type": "java.lang.String",
+    "description": "Username for Administrator"
+  }
+]}
